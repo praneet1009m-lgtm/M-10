@@ -30,14 +30,21 @@
 
   /* Reveal on scroll */
   var reveals = $$('.reveal');
-  if ('IntersectionObserver' in window && !reduceMotion) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add('is-in'); });
+  function startReveals() {
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+      reveals.forEach(function (el) { io.observe(el); });
+    } else {
+      reveals.forEach(function (el) { el.classList.add('is-in'); });
+    }
   }
+  /* v9: while the loader curtain is up, hold the first reveals until it lifts (failsafe: 4.5s) */
+  if (document.documentElement.classList.contains('is-loading')) {
+    var started = false, go = function () { if (!started) { started = true; startReveals(); } };
+    window.addEventListener('m10:ready', go); setTimeout(go, 4500);
+  } else { startReveals(); }
 
   /* Current section in nav */
   var navLinks = $$('.nav__menu a[href^="#"]:not(.btn)');

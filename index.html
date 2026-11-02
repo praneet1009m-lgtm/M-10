@@ -16,9 +16,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Knewave&family=Permanent+Marker&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.replace('no-js','js');</script>
+<script>(function(d){d.classList.replace('no-js','js');var q=location.search,r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r&&q.indexOf('noloader')<0&&q.indexOf('still')<0)d.classList.add('is-loading');})(document.documentElement);</script>
+<link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="projects.css">
 </head>
 <body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__speed"></div>
+  <div class="loader__panel">
+    <span class="logo loader__logo">M10</span>
+    <div class="loader__meta"><span class="loader__txt">Inking the page</span><div class="loader__bar"><i></i></div></div>
+  </div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
@@ -137,59 +146,67 @@
     <p class="sr-only" id="filterStatus" aria-live="polite"></p>
 
     <div class="cards">
-      <article class="card reveal" data-cat="web">
-        <div class="card__media"><img src="assets/img/proj-redmagic.webp" width="1000" height="536" alt="Redmagic Titan 16 Pro gaming laptop landing page clone" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">01</p>
+      <article class="card reveal" data-feat data-cat="web">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-redmagic.webp" width="1000" height="536" alt="Redmagic Titan 16 Pro gaming laptop landing page clone" loading="lazy"></div></div>
+        <div class="card__body" data-ch="01">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>01</p>
           <h3>RedMagic Clone</h3>
+          <p class="card__tag">Dark. Fast. Configurable.</p>
           <ul class="tags" aria-label="Tech used"><li>React</li><li>Three.js</li><li>GSAP</li><li>Tailwind</li><li>TypeScript</li></ul>
-          <p>A front-end recreation of a gaming-laptop product page: dark hero, spec highlights and a configure flow.</p>
-          <a class="card__link" href="https://praneetkamble.github.io/Redmagic_clone/" target="_blank" rel="noopener">Visit live site<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">A front-end recreation of a gaming-laptop product page: dark hero, spec highlights and a configure flow.</p>
+          <a class="card__link card__cta" href="https://praneetkamble.github.io/Redmagic_clone/" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="ai">
-        <div class="card__media"><img src="assets/img/proj-resume.webp" width="1000" height="420" alt="Resume Analyzer landing page: AI-powered resume analysis" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">02</p>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-resume.webp" width="1000" height="420" alt="Resume Analyzer landing page: AI-powered resume analysis" loading="lazy"></div></div>
+        <div class="card__body" data-ch="02">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>02</p>
           <h3>Resume Analyzer</h3>
+          <p class="card__tag">Will the ATS read this?</p>
           <ul class="tags" aria-label="Tech used"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Recharts</li></ul>
-          <p>Upload a resume to find ATS issues, missing skills and weak sections, with suggestions to improve it.</p>
-          <a class="card__link" href="https://github.com/praneetkamble/resume_analyser" target="_blank" rel="noopener">View code on GitHub<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">Upload a resume to find ATS issues, missing skills and weak sections, with suggestions to improve it.</p>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/resume_analyser" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="local" data-demo>
-        <div class="card__media card__media--duo">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media card__media--duo">
           <img src="assets/img/cafe-menu.webp" width="1000" height="625" alt="Kesar Lane Café demo: guest menu with coffee items, veg filter and live order status bar" loading="lazy">
           <img class="card__phone" src="assets/img/cafe-mobile.webp" width="420" height="909" alt="" loading="lazy">
           <span class="badge">Demo · fictional cafe</span>
-        </div>
-        <div class="card__body">
-          <p class="card__num">03</p>
+        </div></div>
+        <div class="card__body" data-ch="03">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>03</p>
           <h3>QR Table Ordering: Cafe</h3>
+          <p class="card__tag">Scan. Order. Served.</p>
           <ul class="tags" aria-label="Tech used"><li>HTML</li><li>CSS</li><li>Vanilla JS</li><li>No build step</li></ul>
-          <p>Guests scan the table QR, browse, customise and order. The counter sees live orders by table, marks them Preparing or Served, and can switch items out of stock.</p>
+          <p class="card__desc">Guests scan the table QR, browse, customise and order. The counter sees live orders by table, marks them Preparing or Served, and can switch items out of stock.</p>
           <div class="card__links">
-            <a class="card__link" href="demos/cafe/index.html?table=5" target="_blank" rel="noopener">Guest view<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+            <a class="card__link card__cta" href="demos/cafe/index.html?table=5" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: guest view (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Guest view ↗</span></a>
             <a class="card__link" href="demos/cafe/dashboard.html" target="_blank" rel="noopener">Staff dashboard<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
 
-      <article class="card reveal" data-cat="local" data-demo>
-        <div class="card__media card__media--duo">
+      <article class="card reveal" data-feat data-cat="local" data-demo>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media card__media--duo">
           <img src="assets/img/rest-menu.webp" width="1000" height="625" alt="Meher Darbar demo: restaurant menu with starters, veg and non-veg markers and half or full portions" loading="lazy">
           <img class="card__phone" src="assets/img/rest-mobile.webp" width="420" height="909" alt="" loading="lazy">
           <span class="badge">Demo · fictional restaurant</span>
-        </div>
-        <div class="card__body">
-          <p class="card__num">04</p>
+        </div></div>
+        <div class="card__body" data-ch="04">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>04</p>
           <h3>QR Table Ordering: Restaurant</h3>
+          <p class="card__tag">Table, seat, kitchen, bill.</p>
           <ul class="tags" aria-label="Tech used"><li>HTML</li><li>CSS</li><li>Vanilla JS</li><li>BroadcastChannel</li></ul>
-          <p>Ordering by table and seat, half/full portions, a kitchen display (New, Cooking, Ready, Served), Call waiter, Request bill and a per-seat bill with GST.</p>
+          <p class="card__desc">Ordering by table and seat, half/full portions, a kitchen display (New, Cooking, Ready, Served), Call waiter, Request bill and a per-seat bill with GST.</p>
           <div class="card__links">
-            <a class="card__link" href="demos/restaurant/index.html?table=4&amp;seat=2" target="_blank" rel="noopener">Guest view<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+            <a class="card__link card__cta" href="demos/restaurant/index.html?table=4&amp;seat=2" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: guest view (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Guest view ↗</span></a>
             <a class="card__link" href="demos/restaurant/kitchen.html" target="_blank" rel="noopener">Kitchen<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
             <a class="card__link" href="demos/restaurant/billing.html" target="_blank" rel="noopener">Billing<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
           </div>
@@ -197,80 +214,94 @@
       </article>
 
       <article class="card reveal" data-cat="ai">
-        <div class="card__media"><img src="assets/img/proj-recommendation.webp" width="1000" height="531" alt="Standards Recommend: search for the Indian standard that applies to a product" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">05</p>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-recommendation.webp" width="1000" height="531" alt="Standards Recommend: search for the Indian standard that applies to a product" loading="lazy"></div></div>
+        <div class="card__body" data-ch="05">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>05</p>
           <h3>Standards Recommendation</h3>
+          <p class="card__tag">Which IS code applies?</p>
           <ul class="tags" aria-label="Tech used"><li>React</li><li>TypeScript</li><li>Gemini API</li><li>Express</li></ul>
-          <p>Describe a product and get the Indian Standards (IS codes) that apply to it, ranked, with category filters.</p>
-          <a class="card__link" href="https://praneetkamble.vercel.app" target="_blank" rel="noopener">Visit live site<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">Describe a product and get the Indian Standards (IS codes) that apply to it, ranked, with category filters.</p>
+          <a class="card__link card__cta" href="https://praneetkamble.vercel.app" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="ai">
-        <div class="card__media"><img src="assets/img/proj-percentile.webp" width="1000" height="499" alt="Percentile Predictor: JEE and CET percentile estimate form with result gauge" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">06</p>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-percentile.webp" width="1000" height="499" alt="Percentile Predictor: JEE and CET percentile estimate form with result gauge" loading="lazy"></div></div>
+        <div class="card__body" data-ch="06">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>06</p>
           <h3>Percentile Predictor</h3>
+          <p class="card__tag">Score in, rank band out.</p>
           <ul class="tags" aria-label="Tech used"><li>JavaScript</li><li>Education</li></ul>
-          <p>Estimates percentile and rank band for JEE and CET-style entrance exams from an expected score.</p>
-          <a class="card__link" href="https://percentile-predictor.vercel.app/" target="_blank" rel="noopener">Visit live site<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">Estimates percentile and rank band for JEE and CET-style entrance exams from an expected score.</p>
+          <a class="card__link card__cta" href="https://percentile-predictor.vercel.app/" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="web">
-        <div class="card__media"><img src="assets/img/proj-creative-portfolio.webp" width="1000" height="420" alt="Creative developer portfolio with neon green accent and 3D avatar" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">07</p>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-creative-portfolio.webp" width="1000" height="420" alt="Creative developer portfolio with neon green accent and 3D avatar" loading="lazy"></div></div>
+        <div class="card__body" data-ch="07">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>07</p>
           <h3>Creative Portfolio</h3>
+          <p class="card__tag">Dark, neon, animated.</p>
           <ul class="tags" aria-label="Tech used"><li>React</li><li>Tailwind</li><li>Framer Motion</li></ul>
-          <p>An earlier personal portfolio with a dark neon look and an illustrated developer avatar.</p>
-          <a class="card__link" href="https://portfolio-sooty-one-52.vercel.app/" target="_blank" rel="noopener">Visit live site<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">An earlier personal portfolio with a dark neon look and an illustrated developer avatar.</p>
+          <a class="card__link card__cta" href="https://portfolio-sooty-one-52.vercel.app/" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="web">
-        <div class="card__media"><img src="assets/img/proj-influencer.webp" width="1000" height="562" alt="Scrapbook-style portfolio website for a lifestyle creator" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">08</p>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-influencer.webp" width="1000" height="562" alt="Scrapbook-style portfolio website for a lifestyle creator" loading="lazy"></div></div>
+        <div class="card__body" data-ch="08">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>08</p>
           <h3>Influencer Portfolio</h3>
+          <p class="card__tag">A scrapbook, online.</p>
           <ul class="tags" aria-label="Type"><li>Portfolio site</li><li>Creator</li></ul>
-          <p>A scrapbook-style portfolio for a lifestyle creator, with photo collage, film-strip details and social links.</p>
-          <a class="card__link" href="https://mau-portfolio-one.vercel.app" target="_blank" rel="noopener">Visit live site<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">A scrapbook-style portfolio for a lifestyle creator, with photo collage, film-strip details and social links.</p>
+          <a class="card__link card__cta" href="https://mau-portfolio-one.vercel.app" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
 
       <!-- NOTE: the GitHub repos below are placeholders; they have not been created yet (see ai-projects/*/README.md; delta, docq and leadagent). -->
-      <article class="card reveal" data-cat="ai">
-        <div class="card__media"><img src="assets/img/proj-docq.webp" width="1000" height="625" alt="DocQ app: a question about incident reporting answered with a page citation and the retrieved passages" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">09</p>
+      <article class="card reveal" data-feat data-cat="ai">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-docq.webp" width="1000" height="625" alt="DocQ app: a question about incident reporting answered with a page citation and the retrieved passages" loading="lazy"></div></div>
+        <div class="card__body" data-ch="09">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>09</p>
           <h3>DocQ: Document Q&amp;A (RAG)</h3>
+          <p class="card__tag">Every answer cites its page.</p>
           <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>MiniLM embeddings</li><li>FAISS</li><li>BM25</li></ul>
-          <p>Upload PDFs and ask questions. Every answer cites the document and page it came from. Hybrid search, extractive answers, with an optional LLM you plug in. Measured on my test set of 25 questions over sample documents I wrote: right page in the top 3 for 24 of 25, answer cited the right page for 24 of 25.</p>
-          <a class="card__link" href="https://github.com/praneetkamble/docq" target="_blank" rel="noopener">View code on GitHub<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">Upload PDFs and ask questions. Every answer cites the document and page it came from. Hybrid search, extractive answers, with an optional LLM you plug in. Measured on my test set of 25 questions over sample documents I wrote: right page in the top 3 for 24 of 25, answer cited the right page for 24 of 25.</p>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/docq" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="ai">
-        <div class="card__media"><img src="assets/img/proj-leadagent.webp" width="1000" height="625" alt="LeadAgent dashboard: a business scored 95 out of 100 with a rubric, a step-by-step trace and a pitch draft waiting for approval" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">10</p>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-leadagent.webp" width="1000" height="625" alt="LeadAgent dashboard: a business scored 95 out of 100 with a rubric, a step-by-step trace and a pitch draft waiting for approval" loading="lazy"></div></div>
+        <div class="card__body" data-ch="10">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>10</p>
           <h3>LeadAgent: Agent with human approval</h3>
+          <p class="card__tag">A human signs off first.</p>
           <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>Agent pipeline</li><li>Human-in-the-loop</li></ul>
-          <p>Reads a business website, extracts facts, scores fit on a transparent 100-point rubric, drafts a pitch and then stops until a person approves, edits or rejects it. Nothing is sent automatically. Rule-based by default, optional LLM. Shown on 6 fictional sample sites, with 19 automated tests.</p>
-          <a class="card__link" href="https://github.com/praneetkamble/leadagent" target="_blank" rel="noopener">View code on GitHub<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">Reads a business website, extracts facts, scores fit on a transparent 100-point rubric, drafts a pitch and then stops until a person approves, edits or rejects it. Nothing is sent automatically. Rule-based by default, optional LLM. Shown on 6 fictional sample sites, with 19 automated tests.</p>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/leadagent" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
       </article>
 
-      <article class="card reveal" data-cat="ai">
-        <div class="card__media"><img src="assets/img/proj-delta.webp" width="1000" height="625" alt="Delta OS dashboard: a glowing central core with a Talk to Delta input, live system gauges, active modules, today's tasks and quick-action buttons, labelled as a simulated demo PC" loading="lazy"></div>
-        <div class="card__body">
-          <p class="card__num">11</p>
+      <article class="card reveal" data-feat data-cat="ai">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-delta.webp" width="1000" height="625" alt="Delta OS dashboard: a glowing central core with a Talk to Delta input, live system gauges, active modules, today's tasks and quick-action buttons, labelled as a simulated demo PC" loading="lazy"></div></div>
+        <div class="card__body" data-ch="11">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>11</p>
           <h3>Delta: Personal PC assistant</h3>
+          <p class="card__tag">Safe, ask first, or blocked.</p>
           <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>Tool calling</li><li>Safety model</li></ul>
-          <p>A local assistant for a Windows PC: apps, volume, files, reminders, notes and more, by typing or voice. Every action passes one gate that decides safe, ask first or blocked, keeps an audit log and keeps file access inside chosen folders. Runs on a free hosted open-weight model (or fully offline with rules). The dashboard shows live vitals, tasks, activity and safety state next to the chat, and a Vibe Coding space lets you describe an app in plain English, review the code changes as diffs, preview it live and undo with git. Self-test passes on a real Windows PC; the dashboard screenshot uses simulated demo values (693 automated tests passing).</p>
-          <a class="card__link" href="https://github.com/praneetkamble/delta" target="_blank" rel="noopener">View code on GitHub<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          <p class="card__desc">A local assistant for a Windows PC: apps, volume, files, reminders, notes and more, by typing or voice. Every action passes one gate that decides safe, ask first or blocked, keeps an audit log and keeps file access inside chosen folders. Runs on a free hosted open-weight model (or fully offline with rules). The dashboard shows live vitals, tasks, activity and safety state next to the chat, and a Vibe Coding space lets you describe an app in plain English, review the code changes as diffs, preview it live and undo with git. Self-test passes on a real Windows PC; the dashboard screenshot uses simulated demo values (693 automated tests passing).</p>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/delta" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
       </article>
     </div>
@@ -440,5 +471,6 @@
 </footer>
 
 <script src="script.js" defer></script>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>
