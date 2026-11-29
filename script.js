@@ -133,7 +133,7 @@
 
   /* WhatsApp: disabled until a number is set */
   var wa = $('#waLink');
-  if (WHATSAPP_NUMBER) {
+  if (wa && WHATSAPP_NUMBER) {
     wa.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Hi Praneet, I saw your M10 portfolio and would like to talk about a project.');
     wa.target = '_blank'; wa.rel = 'noopener';
     wa.innerHTML = 'WhatsApp <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span>';

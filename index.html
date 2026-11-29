@@ -3,22 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>M10 | Praneet Kamble: Crafting Software. Engineering Intelligence.</title>
-<meta name="description" content="M10 is Praneet Kamble, a Computer Engineering student and full-stack developer near Mumbai. Websites, AI applications and UI/UX, with clear prices for local businesses.">
+<title>Praneet Kamble (M10) | Full-stack developer: web apps, Java backends, RAG and AI agents</title>
+<meta name="description" content="Praneet Kamble, Computer Engineering student near Mumbai. Full-stack developer (React, Node.js, Python, Java). Projects: DocQ (RAG with page citations and evals), Delta (tool-calling PC assistant with a safety gate), LeadAgent, Java backend services. Open to internships.">
+<meta name="author" content="Praneet Kamble">
+<link rel="canonical" href="https://m-10-nu.vercel.app/">
 <meta name="theme-color" content="#0b0b0b">
-<link rel="preload" as="image" href="assets/art/hero-main.webp" fetchpriority="high">
-<meta property="og:title" content="M10 | Praneet Kamble">
-<meta property="og:description" content="Crafting Software. Engineering Intelligence. Websites, AI solutions and UI/UX by Praneet Kamble.">
+<link rel="preload" as="image" href="assets/art/hero-main.webp" imagesrcset="assets/art/hero-main-450.webp 450w, assets/art/hero-main-600.webp 600w, assets/art/hero-main.webp 900w" imagesizes="(max-width: 760px) 92vw, 44vw" fetchpriority="high">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/art/hero-main.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0b'/%3E%3Ctext x='5' y='45' font-family='Impact,Arial Black,sans-serif' font-size='34' fill='%23fff'%3EM10%3C/text%3E%3C/svg%3E">
+<meta property="og:site_name" content="M10 | Praneet Kamble">
+<meta property="og:url" content="https://m-10-nu.vercel.app/">
+<meta property="og:title" content="Praneet Kamble (M10) | Full-stack and AI developer">
+<meta property="og:description" content="Web apps, Java backends, a RAG document Q&amp;A with evals and tool-calling agents that ask before acting. Computer Engineering student near Mumbai, open to internships.">
+<meta property="og:image" content="https://m-10-nu.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="M10, Praneet Kamble: manga-style portfolio cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Praneet Kamble (M10) | Full-stack and AI developer">
+<meta name="twitter:description" content="Web apps, Java backends, RAG with evals and tool-calling agents. Open to internships.">
+<meta name="twitter:image" content="https://m-10-nu.vercel.app/assets/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Praneet Kamble","alternateName":"M10","url":"https://m-10-nu.vercel.app/","jobTitle":"Full-stack developer","email":"mailto:praneetkamble051112@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Maharashtra","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"G V Acharya College of Engineering and Technology (University of Mumbai)"},"sameAs":["https://github.com/praneetkamble","https://www.linkedin.com/in/praneet-kamble-1b03b13a5"],"knowsAbout":["React","Next.js","Node.js","Python","FastAPI","Java","Spring Boot","Retrieval-augmented generation","LLM tool calling"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Knewave&family=Permanent+Marker&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>(function(d){d.classList.replace('no-js','js');var q=location.search,r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r&&q.indexOf('noloader')<0&&q.indexOf('still')<0)d.classList.add('is-loading');})(document.documentElement);</script>
+<script>(function(d){d.classList.replace('no-js','js');var q=location.search,r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r&&innerWidth>760&&q.indexOf('noloader')<0&&q.indexOf('still')<0)d.classList.add('is-loading');})(document.documentElement);</script>
 <link rel="stylesheet" href="fx.css">
 <link rel="stylesheet" href="projects.css">
+<link rel="stylesheet" href="upgrade.css">
 </head>
 <body>
 <div class="loader" id="loader" aria-hidden="true">
@@ -42,10 +57,11 @@
     <nav class="nav__menu" id="navMenu" aria-label="Main">
       <a href="#home">Home</a>
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#services">Services</a>
       <a href="#contact">Contact</a>
-      <a class="btn btn--light btn--sm nav__cta" href="#contact">Let's Build <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn--light btn--sm nav__cta" href="assets/files/Praneet_Kamble_Resume.pdf" download>Resume <span class="arr" aria-hidden="true">↓</span></a>
     </nav>
   </div>
 </header>
@@ -62,37 +78,38 @@
         <span class="sr-only">, Praneet Kamble.</span>
         <span class="hero__tag display">Crafting Software.<br>Engineering <span class="invert">Intelligence.</span></span>
       </h1>
-      <p class="hero__intro reveal">I'm Praneet Kamble. I build modern websites, AI applications and digital products that solve real problems, plus fast, fairly priced websites for local businesses.</p>
+      <p class="hero__role reveal">Full-stack developer · React, Node.js, Python, Java · open to internships</p>
+      <p class="hero__intro reveal">I'm Praneet Kamble, a Computer Engineering student near Mumbai. I build web apps and backend services, and AI tools that show their work: a document Q&amp;A that cites the page behind every answer, and agents that call tools in a loop but stop and ask before anything risky.</p>
       <div class="btn-row reveal">
         <a class="btn btn--light" href="#projects">View My Work <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="#contact">Let's Talk</a>
+        <a class="btn btn--ghost" href="assets/files/Praneet_Kamble_Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
       </div>
-      <p class="hero__meta reveal"><span>Based near Mumbai</span><span>React · Node.js · Python</span><span>Websites from ₹4,999</span></p>
+      <p class="hero__meta reveal"><span>Based near Mumbai</span><span>Intern, Elevance Skills (Oct 2026)</span><span>Websites from ₹4,999</span></p>
       <a class="scroll-cue reveal" href="#about"><i aria-hidden="true"></i>Scroll</a>
     </div>
 
     <!-- Manga panel collage (original illustrations) -->
     <div class="hero__panels reveal" id="heroPanels" aria-label="Illustrated manga panels">
       <figure class="mpanel mpanel--main" data-depth="1">
-        <img src="assets/art/hero-main.webp" width="900" height="1200" alt="Manga ink illustration: a young developer with spiky hair, seen from behind, looks up between towering city buildings toward a burst of light." fetchpriority="high">
+        <img src="assets/art/hero-main.webp" srcset="assets/art/hero-main-450.webp 450w, assets/art/hero-main-600.webp 600w, assets/art/hero-main.webp 900w" sizes="(max-width: 760px) 92vw, 44vw" width="900" height="1200" alt="Manga ink illustration: a young developer with spiky hair, seen from behind, looks up between towering city buildings toward a burst of light." fetchpriority="high">
       </figure>
       <figure class="mpanel mpanel--s1" data-depth="2.2">
-        <img src="assets/art/panel-ideas.webp" width="520" height="400" alt="Ink panel of a glowing light bulb above a sketch notebook." loading="lazy">
+        <img src="assets/art/panel-ideas.webp" srcset="assets/art/panel-ideas-300.webp 300w, assets/art/panel-ideas.webp 520w" sizes="(max-width: 760px) 40vw, 18vw" width="520" height="400" alt="Ink panel of a glowing light bulb above a sketch notebook." loading="lazy">
         <figcaption class="caption">Ideas.</figcaption>
       </figure>
       <figure class="mpanel mpanel--s2" data-depth="1.6">
-        <img src="assets/art/panel-code.webp" width="520" height="400" alt="Ink panel: the developer, seen over the shoulder, works at a laptop with lines of code on screen." loading="lazy">
+        <img src="assets/art/panel-code.webp" srcset="assets/art/panel-code-300.webp 300w, assets/art/panel-code.webp 520w" sizes="(max-width: 760px) 40vw, 18vw" width="520" height="400" alt="Ink panel: the developer, seen over the shoulder, works at a laptop with lines of code on screen." loading="lazy">
         <figcaption class="caption">Code.</figcaption>
       </figure>
       <figure class="mpanel mpanel--s3" data-depth="2.6">
-        <img src="assets/art/panel-impact.webp" width="520" height="400" alt="Ink panel of a city skyline with the sun rising behind it." loading="lazy">
+        <img src="assets/art/panel-impact.webp" srcset="assets/art/panel-impact-300.webp 300w, assets/art/panel-impact.webp 520w" sizes="(max-width: 760px) 40vw, 18vw" width="520" height="400" alt="Ink panel of a city skyline with the sun rising behind it." loading="lazy">
         <figcaption class="caption">Impact.</figcaption>
       </figure>
     </div>
   </div>
   <div class="marquee" aria-hidden="true"><div class="marquee__track">
-    <span>Websites</span><span>AI Apps</span><span>UI / UX</span><span>React</span><span>Node.js</span><span>Python</span><span>QR Table Ordering</span><span>Automations</span>
-    <span>Websites</span><span>AI Apps</span><span>UI / UX</span><span>React</span><span>Node.js</span><span>Python</span><span>QR Table Ordering</span><span>Automations</span>
+    <span>Web Apps</span><span>RAG</span><span>Agent Loops</span><span>React</span><span>Node.js</span><span>Python</span><span>Java</span><span>QR Table Ordering</span>
+    <span>Web Apps</span><span>RAG</span><span>Agent Loops</span><span>React</span><span>Node.js</span><span>Python</span><span>Java</span><span>QR Table Ordering</span>
   </div></div>
   <div class="marquee marquee--alt" aria-hidden="true"><div class="marquee__track">
     <span>Crafting Software</span><span>Engineering Intelligence</span><span>Ideas</span><span>Code</span><span>Impact</span>
@@ -105,24 +122,107 @@
 <section class="section paper" id="about" aria-labelledby="aboutTitle">
   <div class="wrap about">
     <figure class="mpanel about__art reveal reveal--wipe">
-      <img src="assets/art/about-portrait.webp" width="900" height="760" alt="Manga ink portrait of a fictional young developer in profile, spiky hair swept back, headphones around the neck, city lights behind." loading="lazy">
+      <img src="assets/art/about-portrait.webp" srcset="assets/art/about-portrait-480.webp 480w, assets/art/about-portrait.webp 900w" sizes="(max-width: 760px) 92vw, 44vw" width="900" height="760" alt="Manga ink portrait of a fictional young developer in profile, spiky hair swept back, headphones around the neck, city lights behind." loading="lazy">
       <figcaption class="brush about__stamp" aria-hidden="true">About<br>Me</figcaption>
     </figure>
 
     <div class="about__copy reveal">
       <p class="chapter"><b>01</b> About</p>
       <h2 id="aboutTitle" class="display h2">A developer who turns ideas into reality.</h2>
-      <p>I'm Praneet Kamble, a Computer Engineering student and full-stack developer based near Mumbai. I build AI applications, modern websites, desktop software and automation systems, mostly with <strong>React, Node.js and Python</strong>.</p>
-      <p>Great software is more than code. It should be fast, intuitive, visually refined, and designed with the people who use it in mind. Every project is a chance to learn and push what's possible.</p>
+      <p>I'm Praneet Kamble, a second-year BE Computer Engineering student at the University of Mumbai (2025–2029) and a full-stack developer. I work mostly in <strong>React, Node.js, Python and Java</strong>.</p>
+      <p>Most of my recent work is AI tooling with the checks left in: retrieval with a test set I can rerun, agents capped at a fixed number of steps, and an approval step before anything gets written or sent. Each README says what I tested and what I didn't.</p>
       <p>Alongside product work I run a small web studio for local businesses: one-page and five-page websites, QR table ordering for cafes and restaurants, and Google Business Profile fixes so customers can actually find you.</p>
-      <a class="btn btn--dark" href="#contact">Work with me <span class="arr" aria-hidden="true">→</span></a>
+      <div class="btn-row btn-row--tight"><a class="btn btn--dark" href="#contact">Work with me <span class="arr" aria-hidden="true">→</span></a><a class="btn btn--outline-dark" href="assets/files/Praneet_Kamble_Resume.pdf" download>Resume (PDF) <span aria-hidden="true">↓</span></a></div>
 
       <!-- Only countable stats: each number can be checked on this page (script.js recounts them from the DOM) -->
       <ul class="stats" aria-label="Quick facts you can count on this page">
         <li class="stat reveal"><strong data-count="projects">10</strong><span>projects &amp; demos on this page</span></li>
         <li class="stat reveal"><strong data-count="demos">2</strong><span>working QR-ordering demos</span></li>
-        <li class="stat reveal"><strong data-count="tools">3</strong><span>core tools: React · Node.js · Python</span></li>
+        <li class="stat reveal"><strong data-count="tools">3</strong><span>Java services tested in CI</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE + SKILLS ================= -->
+<section class="section paper exp" id="experience" aria-labelledby="expTitle">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="chapter"><b>02</b> Experience</p>
+      <h2 id="expTitle" class="brush sec-title sec-title--dark">Work <span>So Far</span></h2>
+    </header>
+
+    <div class="exp__grid">
+      <ol class="timeline" aria-label="Experience">
+        <li class="job reveal">
+          <div class="job__head">
+            <h3 class="display">Software Development Intern</h3>
+            <p class="job__meta"><strong>Elevance Skills</strong> · Remote · Oct 2026</p>
+          </div>
+          <p class="job__proj">Built <strong>InstAI</strong>, an Instagram-style social app, during the internship.</p>
+          <ul class="job__list">
+            <li>Posts, stories, an admin dashboard and a UI in six languages.</li>
+            <li>Razorpay plans (Free, Bronze, Silver, Gold) with post limits checked on the server, payment signature checks and invoice emails.</li>
+            <li>JWT login, OTP rules that change by browser and device, lockout after repeated failed logins, and a login history (browser, OS, device, IP).</li>
+          </ul>
+          <ul class="tags tags--dark" aria-label="Tech used"><li>Next.js</li><li>Node.js / Express</li><li>MongoDB</li><li>Socket.io</li><li>Razorpay</li><li>JWT</li></ul>
+          <p class="job__links"><a href="https://github.com/praneetkamble/instagram_clone" target="_blank" rel="noopener">Code on GitHub<span class="sr-only"> (opens in a new tab)</span> ↗</a></p>
+        </li>
+        <li class="job reveal">
+          <div class="job__head">
+            <h3 class="display">Freelance Web Developer</h3>
+            <p class="job__meta"><strong>Independent</strong> · Remote</p>
+          </div>
+          <ul class="job__list">
+            <li>Sample shop sites for Instagram sellers: cart, a sample checkout (no real payment taken), order tracking, and sending the order as an Instagram DM.</li>
+            <li>A scrapbook-style site for a lifestyle creator: <a href="https://mautales.vercel.app" target="_blank" rel="noopener">mautales.vercel.app<span class="sr-only"> (opens in a new tab)</span></a>.</li>
+            <li>The two QR table-ordering demos in the projects below.</li>
+          </ul>
+          <ul class="tags tags--dark" aria-label="Tech used"><li>HTML / CSS / JS</li><li>React</li><li>GSAP</li><li>Vercel</li></ul>
+        </li>
+        <li class="job reveal">
+          <div class="job__head">
+            <h3 class="display">Short-form Video Editor</h3>
+            <p class="job__meta"><strong>Freelance</strong> · Remote</p>
+          </div>
+          <ul class="job__list">
+            <li>Reels and short videos in Premiere Pro, CapCut and DaVinci Resolve: cuts, captions, music and colour.</li>
+          </ul>
+          <p class="job__links"><a href="https://praneet-edits.vercel.app" target="_blank" rel="noopener">Sample edits<span class="sr-only"> (opens in a new tab)</span> ↗</a></p>
+        </li>
+        <li class="job job--edu reveal">
+          <div class="job__head">
+            <h3 class="display">BE, Computer Engineering</h3>
+            <p class="job__meta"><strong>G V Acharya College of Engineering and Technology</strong> · University of Mumbai · 2025–2029 (2nd year)</p>
+          </div>
+          <p class="job__proj">Hackathons: UIDAI Data Hackathon 2026; GVHAX 2026 (ManakSetu, below).</p>
+        </li>
+      </ol>
+
+      <aside class="skills reveal" aria-labelledby="skillsTitle">
+        <h3 id="skillsTitle" class="display skills__title">Skills</h3>
+        <div class="skill">
+          <p class="skill__name">Languages</p>
+          <ul class="tags tags--dark"><li>Java</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>C</li><li>HTML / CSS</li></ul>
+        </div>
+        <div class="skill">
+          <p class="skill__name">Frontend</p>
+          <ul class="tags tags--dark"><li>React</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>Three.js</li><li>GSAP</li></ul>
+        </div>
+        <div class="skill">
+          <p class="skill__name">Backend &amp; data</p>
+          <ul class="tags tags--dark"><li>Node.js / Express</li><li>FastAPI</li><li>Spring Boot</li><li>REST APIs</li><li>JWT</li><li>MongoDB</li><li>PostgreSQL</li><li>Redis</li><li>SQLite</li><li>Flyway</li></ul>
+        </div>
+        <div class="skill">
+          <p class="skill__name">AI / ML</p>
+          <ul class="tags tags--dark"><li>RAG</li><li>sentence-transformers (MiniLM)</li><li>FAISS</li><li>BM25</li><li>scikit-learn (TF-IDF)</li><li>LLM tool calling</li><li>OpenAI-compatible APIs (Groq, Ollama)</li><li>Retrieval evals</li></ul>
+        </div>
+        <div class="skill">
+          <p class="skill__name">Testing &amp; tools</p>
+          <ul class="tags tags--dark"><li>pytest</li><li>JUnit 5</li><li>Git</li><li>GitHub Actions</li><li>Maven</li><li>Vercel</li></ul>
+        </div>
+        <a class="btn btn--dark btn--block" href="assets/files/Praneet_Kamble_Resume.pdf" download>Download resume (PDF) <span aria-hidden="true">↓</span></a>
+      </aside>
     </div>
   </div>
 </section>
@@ -132,58 +232,84 @@
 <section class="section ink grunge" id="projects" aria-labelledby="projTitle">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="chapter"><b>02</b> Work</p>
+      <p class="chapter"><b>03</b> Work</p>
       <h2 id="projTitle" class="brush sec-title">Featured <span>Projects</span></h2>
-      <p class="sec-sub">Some of the things I've built. Screenshots are real; the cafe and restaurant demos are fictional sample businesses with sample prices. The AI projects run locally; DocQ and LeadAgent use sample documents and websites I wrote myself.</p>
+      <p class="sec-sub">What I've built, with what each one actually does and how far it was tested. Screenshots are real. The AI projects run locally; DocQ and LeadAgent use sample documents and websites I wrote. The cafe and restaurant demos are fictional businesses with sample prices.</p>
     </header>
 
     <div class="chips reveal" role="group" aria-label="Filter projects">
       <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <span data-chip-count="all">10</span></button>
-      <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI &amp; tools <span data-chip-count="ai">6</span></button>
-      <button class="chip" type="button" data-filter="web" aria-pressed="false">Web <span data-chip-count="web">2</span></button>
+      <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI &amp; agents <span data-chip-count="ai">4</span></button>
+      <button class="chip" type="button" data-filter="web" aria-pressed="false">Web <span data-chip-count="web">4</span></button>
       <button class="chip" type="button" data-filter="local" aria-pressed="false">Local business <span data-chip-count="local">2</span></button>
     </div>
     <p class="sr-only" id="filterStatus" aria-live="polite"></p>
 
     <div class="cards">
-      <!-- HIDDEN FOR NOW (2026-11-13): The Mau Tales scrapbook (mautales.vercel.app).
-           To restore: uncomment this <article> and set the All/Web chip counts and the About projects stat back (All 10→12, Web 2→4, projects 10→12). -->
-      <!--
-      <article class="card reveal" data-feat data-cat="web">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-mautales.webp" width="1000" height="625" alt="The Mau Tales scrapbook site: an open journal with polaroid photos, handwritten notes and a lifestyle creator portrait" loading="lazy"></div></div>
+
+      <article class="card reveal" data-feat data-cat="ai">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-docq.webp" width="1000" height="625" alt="DocQ app: a question about incident reporting answered with a page citation and the retrieved passages" loading="lazy"></div></div>
         <div class="card__body" data-ch="01">
           <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>01</p>
-          <h3>The Mau Tales</h3>
-          <p class="card__tag">Open the scrapbook.</p>
-          <ul class="tags" aria-label="Tech used"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GSAP</li></ul>
-          <p class="card__desc">A digital scrapbook for a lifestyle creator, with a book-style cover, chapters you can drag photos around in, a work-with-me section and YouTube vlogs.</p>
-          <a class="card__link card__cta" href="https://mautales.vercel.app" target="_blank" rel="noopener">
-            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
+          <h3>DocQ: Document Q&amp;A (RAG)</h3>
+          <p class="card__tag">Every answer cites its page.</p>
+          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>MiniLM embeddings</li><li>FAISS</li><li>BM25</li><li>pytest</li></ul>
+          <p class="card__desc">Search tools that answer from PDFs often can't show where an answer came from. DocQ reads PDFs page by page, searches with embeddings plus BM25 combined by rank fusion, and tags every answer sentence with the document and page. It works without an API key; an LLM can be plugged in through any OpenAI-compatible endpoint, and it falls back to extractive answers if the model fails.</p>
+          <dl class="card__facts"><div><dt>Eval</dt><dd>25 questions over 5 sample PDFs I wrote: right page in the top 3 for 24 of 25, answer cited the right page for 24 of 25</dd></div><div><dt>Known gap</dt><dd>Refuses only 1 of 5 out-of-scope questions; written up in the README</dd></div><div><dt>Tests</dt><dd>18 pytest tests</dd></div></dl>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/docq" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
       </article>
-      -->
 
-      <article class="card reveal" data-feat data-cat="web">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-redmagic.webp" width="1000" height="536" alt="Redmagic Titan 16 Pro gaming laptop landing page clone" loading="lazy"></div></div>
+      <article class="card reveal" data-feat data-cat="ai">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-delta.webp" width="1000" height="625" alt="Delta OS dashboard: a glowing central core with a Talk to Delta input, live system gauges, active modules, today's tasks and quick-action buttons, labelled as a simulated demo PC" loading="lazy"></div></div>
         <div class="card__body" data-ch="02">
           <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>02</p>
-          <h3>RedMagic Clone</h3>
-          <p class="card__tag">Dark. Fast. Configurable.</p>
-          <ul class="tags" aria-label="Tech used"><li>React</li><li>Three.js</li><li>GSAP</li><li>Tailwind</li><li>TypeScript</li></ul>
-          <p class="card__desc">A front-end recreation of a gaming-laptop product page: dark hero, spec highlights and a configure flow.</p>
-          <a class="card__link card__cta" href="https://praneetkamble.github.io/Redmagic_clone/" target="_blank" rel="noopener">
-            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
+          <h3>Delta: PC assistant agent</h3>
+          <p class="card__tag">Safe, ask first, or blocked.</p>
+          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>LLM tool calling</li><li>Groq / Ollama</li><li>Safety gate</li><li>pytest</li></ul>
+          <p class="card__desc">A local assistant for a Windows PC: open apps, files, reminders, notes, system stats, by typing or voice. The model works in a tool-calling loop capped at 6 steps; every tool call goes through one gate that marks it safe, ask first or blocked, and writes it to a hash-chained audit log. Its Vibe Coding space runs a coding agent (up to 16 steps: read, search, patch, run) that stages changes as diffs you accept or reject, retries on rate limits, and gets error logs back as untrusted data.</p>
+          <dl class="card__facts"><div><dt>Tested</dt><dd>704 automated tests on Linux with a mock Windows adapter and a scripted mock model</dd></div><div><dt>On real Windows</dt><dd>Self-test passes and Groq-backed chat works; hardware controls and voice not yet proven</dd></div><div><dt>Dashboard shot</dt><dd>Simulated demo values</dd></div></dl>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/delta" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
       </article>
 
       <article class="card reveal" data-cat="ai">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-resume.webp" width="1000" height="420" alt="Resume Analyzer landing page: AI-powered resume analysis" loading="lazy"></div></div>
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-leadagent.webp" width="1000" height="625" alt="LeadAgent dashboard: a business scored 95 out of 100 with a rubric, a step-by-step trace and a pitch draft waiting for approval" loading="lazy"></div></div>
         <div class="card__body" data-ch="03">
           <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>03</p>
-          <h3>Resume Analyzer</h3>
+          <h3>LeadAgent: Agent with human approval</h3>
+          <p class="card__tag">A human signs off first.</p>
+          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>Rule-based pipeline</li><li>Human-in-the-loop</li><li>pytest</li></ul>
+          <p class="card__desc">Reads a business website, pulls out facts with the snippet each came from, scores fit on a 100-point rubric, drafts a pitch, checks that every number and URL in the draft exists in the source, then pauses until a person approves, edits or rejects it. Runs survive a restart. Nothing is sent: approving only saves the text. Rules by default, optional LLM for the draft with a fallback to the template.</p>
+          <dl class="card__facts"><div><dt>Shown on</dt><dd>6 fictional sample sites that ship with the repo</dd></div><div><dt>Tests</dt><dd>21 pytest tests</dd></div></dl>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/leadagent" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="ai">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-recommendation.webp" width="1000" height="531" alt="Standards Recommend: search for the Indian standard that applies to a product" loading="lazy"></div></div>
+        <div class="card__body" data-ch="04">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>04</p>
+          <h3>ManakSetu: Standards Recommendation</h3>
+          <p class="card__tag">Which standard applies?</p>
+          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>scikit-learn TF-IDF</li><li>React</li><li>TypeScript</li></ul>
+          <p class="card__desc">Built at the GVHAX 2026 hackathon (problem statement based on SIH26108). Describe a product in plain words and get matching standards ranked by TF-IDF cosine similarity, with weighted fields, a similarity cut-off and the keywords that matched. It searches a demo catalogue, not the official BIS database, and says so on screen.</p>
+          <a class="card__link card__cta" href="https://github.com/praneetkamble/Standard_recommendation_Engine" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="web">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-resume.webp" width="1000" height="420" alt="Resume Analyzer landing page: AI-powered resume analysis" loading="lazy"></div></div>
+        <div class="card__body" data-ch="05">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>05</p>
+          <h3>ResumeIQ: Resume Analyzer</h3>
           <p class="card__tag">Will the ATS read this?</p>
-          <ul class="tags" aria-label="Tech used"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Recharts</li></ul>
-          <p class="card__desc">Upload a resume to find ATS issues, missing skills and weak sections, with suggestions to improve it.</p>
+          <ul class="tags" aria-label="Tech used"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>FastAPI</li><li>pypdf</li></ul>
+          <p class="card__desc">Upload a PDF, DOCX or TXT resume to get an ATS-style score, missing keywords for a chosen role and section-by-section suggestions. The scoring is rule-based (parsing, keyword lists and checks), not a trained model.</p>
           <a class="card__link card__cta" href="https://github.com/praneetkamble/resume_analyser" target="_blank" rel="noopener">
             <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
         </div>
@@ -195,8 +321,8 @@
           <img class="card__phone" src="assets/img/cafe-mobile.webp" width="420" height="909" alt="" loading="lazy">
           <span class="badge">Demo · fictional cafe</span>
         </div></div>
-        <div class="card__body" data-ch="04">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>04</p>
+        <div class="card__body" data-ch="06">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>06</p>
           <h3>QR Table Ordering: Cafe</h3>
           <p class="card__tag">Scan. Order. Served.</p>
           <ul class="tags" aria-label="Tech used"><li>HTML</li><li>CSS</li><li>Vanilla JS</li><li>No build step</li></ul>
@@ -215,8 +341,8 @@
           <img class="card__phone" src="assets/img/rest-mobile.webp" width="420" height="909" alt="" loading="lazy">
           <span class="badge">Demo · fictional restaurant</span>
         </div></div>
-        <div class="card__body" data-ch="05">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>05</p>
+        <div class="card__body" data-ch="07">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>07</p>
           <h3>QR Table Ordering: Restaurant</h3>
           <p class="card__tag">Table, seat, kitchen, bill.</p>
           <ul class="tags" aria-label="Tech used"><li>HTML</li><li>CSS</li><li>Vanilla JS</li><li>BroadcastChannel</li></ul>
@@ -230,23 +356,23 @@
         </div>
       </article>
 
-      <article class="card reveal" data-cat="ai">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-recommendation.webp" width="1000" height="531" alt="Standards Recommend: search for the Indian standard that applies to a product" loading="lazy"></div></div>
-        <div class="card__body" data-ch="06">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>06</p>
-          <h3>Standards Recommendation</h3>
-          <p class="card__tag">Which IS code applies?</p>
-          <ul class="tags" aria-label="Tech used"><li>React</li><li>TypeScript</li><li>Gemini API</li><li>Express</li></ul>
-          <p class="card__desc">Describe a product and get the Indian Standards (IS codes) that apply to it, ranked, with category filters.</p>
-          <a class="card__link card__cta" href="https://praneetkamble.vercel.app" target="_blank" rel="noopener">
+      <article class="card reveal" data-feat data-cat="web">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-redmagic.webp" width="1000" height="536" alt="Redmagic Titan 16 Pro gaming laptop landing page clone" loading="lazy"></div></div>
+        <div class="card__body" data-ch="08">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>08</p>
+          <h3>RedMagic Clone</h3>
+          <p class="card__tag">Dark. Fast. Configurable.</p>
+          <ul class="tags" aria-label="Tech used"><li>React</li><li>Three.js</li><li>GSAP</li><li>Tailwind</li><li>TypeScript</li></ul>
+          <p class="card__desc">A front-end recreation of a gaming-laptop product page: dark hero, spec highlights and a configure flow.</p>
+          <a class="card__link card__cta" href="https://praneetkamble.github.io/Redmagic_clone/" target="_blank" rel="noopener">
             <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
 
-      <article class="card reveal" data-cat="ai">
+      <article class="card reveal" data-cat="web">
         <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-percentile.webp" width="1000" height="499" alt="Percentile Predictor: JEE and CET percentile estimate form with result gauge" loading="lazy"></div></div>
-        <div class="card__body" data-ch="07">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>07</p>
+        <div class="card__body" data-ch="09">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>09</p>
           <h3>Percentile Predictor</h3>
           <p class="card__tag">Score in, rank band out.</p>
           <ul class="tags" aria-label="Tech used"><li>JavaScript</li><li>Education</li></ul>
@@ -258,8 +384,8 @@
 
       <article class="card reveal" data-cat="web">
         <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-creative-portfolio.webp" width="1000" height="420" alt="Creative developer portfolio with neon green accent and 3D avatar" loading="lazy"></div></div>
-        <div class="card__body" data-ch="08">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>08</p>
+        <div class="card__body" data-ch="10">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>10</p>
           <h3>Creative Portfolio</h3>
           <p class="card__tag">Dark, neon, animated.</p>
           <ul class="tags" aria-label="Tech used"><li>React</li><li>Tailwind</li><li>Framer Motion</li></ul>
@@ -268,9 +394,24 @@
             <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
         </div>
       </article>
-
+      <!-- HIDDEN FOR NOW (2026-11-13): The Mau Tales scrapbook (mautales.vercel.app).
+           To restore: uncomment this <article> and the chip counts and the projects stat are recounted from the DOM by script.js. -->
+      <!--
+      <article class="card reveal" data-feat data-cat="web">
+        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-mautales.webp" width="1000" height="625" alt="The Mau Tales scrapbook site: an open journal with polaroid photos, handwritten notes and a lifestyle creator portrait" loading="lazy"></div></div>
+        <div class="card__body" data-ch="01">
+          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>01</p>
+          <h3>The Mau Tales</h3>
+          <p class="card__tag">Open the scrapbook.</p>
+          <ul class="tags" aria-label="Tech used"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GSAP</li></ul>
+          <p class="card__desc">A digital scrapbook for a lifestyle creator, with a book-style cover, chapters you can drag photos around in, a work-with-me section and YouTube vlogs.</p>
+          <a class="card__link card__cta" href="https://mautales.vercel.app" target="_blank" rel="noopener">
+            <span class="cta__big">Read chapter</span><span class="sr-only">: visit live site (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Live site ↗</span></a>
+        </div>
+      </article>
+      -->
       <!-- HIDDEN FOR NOW (2026-11-13): Influencer Portfolio / mau-portfolio-one.vercel.app.
-           To restore: uncomment this <article> and set the All/Web chip counts and the About projects stat back (All 10→12, Web 2→4, projects 10→12). -->
+           To restore: uncomment this <article> and the chip counts and the projects stat are recounted from the DOM by script.js. -->
       <!--
       <article class="card reveal" data-cat="web">
         <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-influencer.webp" width="1000" height="562" alt="Scrapbook-style portfolio website for a lifestyle creator" loading="lazy"></div></div>
@@ -285,46 +426,28 @@
         </div>
       </article>
       -->
+    </div>
 
-      <!-- NOTE: the GitHub repos below are placeholders; they have not been created yet (see ai-projects/*/README.md; delta, docq and leadagent). -->
-      <article class="card reveal" data-feat data-cat="ai">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-docq.webp" width="1000" height="625" alt="DocQ app: a question about incident reporting answered with a page citation and the retrieved passages" loading="lazy"></div></div>
-        <div class="card__body" data-ch="10">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>10</p>
-          <h3>DocQ: Document Q&amp;A (RAG)</h3>
-          <p class="card__tag">Every answer cites its page.</p>
-          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>MiniLM embeddings</li><li>FAISS</li><li>BM25</li></ul>
-          <p class="card__desc">Upload PDFs and ask questions. Every answer cites the document and page it came from. Hybrid search, extractive answers, with an optional LLM you plug in. Measured on my test set of 25 questions over sample documents I wrote: right page in the top 3 for 24 of 25, answer cited the right page for 24 of 25.</p>
-          <a class="card__link card__cta" href="https://github.com/praneetkamble/docq" target="_blank" rel="noopener">
-            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
-        </div>
-      </article>
-
-      <article class="card reveal" data-cat="ai">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-leadagent.webp" width="1000" height="625" alt="LeadAgent dashboard: a business scored 95 out of 100 with a rubric, a step-by-step trace and a pitch draft waiting for approval" loading="lazy"></div></div>
-        <div class="card__body" data-ch="11">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>11</p>
-          <h3>LeadAgent: Agent with human approval</h3>
-          <p class="card__tag">A human signs off first.</p>
-          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>Agent pipeline</li><li>Human-in-the-loop</li></ul>
-          <p class="card__desc">Reads a business website, extracts facts, scores fit on a transparent 100-point rubric, drafts a pitch and then stops until a person approves, edits or rejects it. Nothing is sent automatically. Rule-based by default, optional LLM. Shown on 6 fictional sample sites, with 19 automated tests.</p>
-          <a class="card__link card__cta" href="https://github.com/praneetkamble/leadagent" target="_blank" rel="noopener">
-            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
-        </div>
-      </article>
-
-      <article class="card reveal" data-feat data-cat="ai">
-        <div class="card__fig"><span class="card__burst" aria-hidden="true"></span><div class="card__media"><img src="assets/img/proj-delta.webp" width="1000" height="625" alt="Delta OS dashboard: a glowing central core with a Talk to Delta input, live system gauges, active modules, today's tasks and quick-action buttons, labelled as a simulated demo PC" loading="lazy"></div></div>
-        <div class="card__body" data-ch="12">
-          <p class="card__num"><span aria-hidden="true">CH.</span><span class="sr-only">Chapter </span>12</p>
-          <h3>Delta: Personal PC assistant</h3>
-          <p class="card__tag">Safe, ask first, or blocked.</p>
-          <ul class="tags" aria-label="Tech used"><li>Python</li><li>FastAPI</li><li>Tool calling</li><li>Safety model</li></ul>
-          <p class="card__desc">A local assistant for a Windows PC: apps, volume, files, reminders, notes and more, by typing or voice. Every action passes one gate that decides safe, ask first or blocked, keeps an audit log and keeps file access inside chosen folders. Runs on a free hosted open-weight model (or fully offline with rules). The dashboard shows live vitals, tasks, activity and safety state next to the chat, and a Vibe Coding space lets you describe an app in plain English, review the code changes as diffs, preview it live and undo with git. Self-test passes on a real Windows PC; the dashboard screenshot uses simulated demo values (693 automated tests passing).</p>
-          <a class="card__link card__cta" href="https://github.com/praneetkamble/delta" target="_blank" rel="noopener">
-            <span class="cta__big">Read chapter</span><span class="sr-only">: view code on GitHub (opens in a new tab)</span> <span class="cta__hint" aria-hidden="true">Code on GitHub ↗</span></a>
-        </div>
-      </article>
+    <div class="more reveal" aria-labelledby="moreTitle">
+      <h3 id="moreTitle" class="display more__title">Backend &amp; systems <span>(Java)</span></h3>
+      <p class="more__sub">No screenshots: these are services and libraries, tested in CI on GitHub Actions.</p>
+      <ul class="more__list">
+        <li>
+          <a class="more__name" href="https://github.com/praneetkamble/url-shortener" target="_blank" rel="noopener">URL Shortener<span class="sr-only"> (code on GitHub, opens in a new tab)</span> ↗</a>
+          <p>Spring Boot API with base62 codes, custom aliases, expiry, a Redis cache on redirects, Redis-backed rate limiting, click analytics and OpenAPI docs. 69 JUnit tests.</p>
+          <ul class="tags"><li>Java 21</li><li>Spring Boot 3</li><li>PostgreSQL</li><li>Redis</li><li>Flyway</li></ul>
+        </li>
+        <li>
+          <a class="more__name" href="https://github.com/praneetkamble/job-scheduler" target="_blank" rel="noopener">Job Scheduler<span class="sr-only"> (code on GitHub, opens in a new tab)</span> ↗</a>
+          <p>Persistent queue for immediate, delayed and cron jobs, with a hand-written cron parser, a worker pool, exponential-backoff retries and lease-based recovery when a worker dies. 66 JUnit tests.</p>
+          <ul class="tags"><li>Java 21</li><li>JDBC</li><li>HikariCP</li><li>H2 / PostgreSQL</li></ul>
+        </li>
+        <li>
+          <a class="more__name" href="https://github.com/praneetkamble/order-matching-engine" target="_blank" rel="noopener">Order Matching Engine<span class="sr-only"> (code on GitHub, opens in a new tab)</span> ↗</a>
+          <p>Limit order book with price-time priority, limit, market and cancel orders (GTC, IOC, FOK), a seeded simulator and JMH benchmarks. Tested against a simple reference matcher on random order flow. 46 tests.</p>
+          <ul class="tags"><li>Java 21</li><li>JMH</li><li>JUnit 5</li></ul>
+        </li>
+      </ul>
     </div>
 
     <div class="soon reveal">
@@ -339,7 +462,7 @@
 <section class="section paper halftone" id="services" aria-labelledby="svcTitle">
   <div class="wrap">
     <header class="sec-head sec-head--split reveal">
-      <div><p class="chapter"><b>03</b> Services</p>
+      <div><p class="chapter"><b>04</b> Services</p>
       <h2 id="svcTitle" class="brush sec-title sec-title--dark">My <span>Services</span></h2></div>
       <p class="display sec-claim">Turning ideas<br>into digital reality.</p>
     </header>
@@ -424,12 +547,12 @@
 
     <div class="contact__grid">
       <div class="contact__intro reveal">
-        <p class="chapter"><b>04</b> Contact</p>
+        <p class="chapter"><b>05</b> Contact</p>
         <h2 id="ctaTitle" class="brush sec-title">Let's <span>Connect</span></h2>
-        <p class="contact__lead">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+        <p class="contact__lead">Hiring for an internship, or need a website or tool built? Email is the fastest way to reach me.</p>
         <div class="contact__btns">
           <a class="btn btn--light" href="mailto:praneetkamble051112@gmail.com">✉ Email Me</a>
-          <a class="btn btn--ghost is-disabled" id="waLink" role="link" aria-disabled="true" tabindex="-1">WhatsApp <span class="todo-tag">TODO: number</span></a>
+          <a class="btn btn--ghost" href="assets/files/Praneet_Kamble_Resume.pdf" download>Resume (PDF) <span aria-hidden="true">↓</span></a>
           <a class="btn btn--ghost" href="https://www.linkedin.com/in/praneet-kamble-1b03b13a5" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
           <a class="btn btn--ghost" href="https://github.com/praneetkamble" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
         </div>
@@ -480,10 +603,12 @@
   <div class="wrap footer__inner">
     <div class="footer__brand">
       <a class="logo footer__logo" href="#home" aria-label="M10, back to top">M10</a>
-      <p><strong>Praneet Kamble</strong><br>Crafting Software. Engineering Intelligence.</p>
+      <p><strong>Praneet Kamble</strong><br>Full-stack developer · Crafting Software. Engineering Intelligence.</p>
     </div>
     <nav class="footer__nav" aria-label="Footer">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
+      <a href="https://github.com/praneetkamble" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://www.linkedin.com/in/praneet-kamble-1b03b13a5" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
       <a href="https://www.instagram.com/kamblepraneet/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
     </nav>
     <a class="footer__top" href="#home" aria-label="Back to top"><span aria-hidden="true">↑</span></a>
